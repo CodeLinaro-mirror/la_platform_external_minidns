@@ -6,11 +6,12 @@ description:
     "See LICENCE_APACHE file for the applicable license terms and conditions."
 
 third_party {
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/MiniDNS/minidns"
+    version: "7a1a69508386db6d84041afed975d6f1020f66c9"
+    closest_version: "1.1.1"
   }
-  version: "1.1.1"
   last_upgrade_date { year: 2025 month: 4 day: 30 }
   license_type: NOTICE
 }
