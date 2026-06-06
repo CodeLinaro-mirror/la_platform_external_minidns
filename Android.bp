@@ -44,7 +44,6 @@ license {
 java_library {
     name: "minidns-core",
     srcs: ["minidns-core/src/main/java/org/minidns/**/*.java"],
-    java_resource_dirs: ["minidns-core/src/main/resources"],
     sdk_version: "current",
     visibility: ["//external/smack"],
 }
@@ -52,7 +51,6 @@ java_library {
 java_library {
     name: "minidns-client",
     srcs: ["minidns-client/src/main/java/org/minidns/**/*.java"],
-    java_resource_dirs: ["minidns-core/src/main/resources"],
     static_libs: ["minidns-core"],
     sdk_version: "current",
     visibility: ["//external/smack"],
@@ -69,7 +67,6 @@ java_library {
 java_library {
     name: "minidns-dnssec",
     srcs: ["minidns-dnssec/src/main/java/org/minidns/**/*.java"],
-    java_resource_dirs: ["minidns-core/src/main/resources"],
     static_libs: [
         "minidns-iterative-resolver",
         "minidns-client",
